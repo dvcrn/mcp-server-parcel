@@ -1,7 +1,6 @@
 {
   "name": "mcp-server-parcel",
   "type": "module",
-  "private": true,
   "bin": {
     "mcp-server-parcel": "./dist/index.js"
   },
