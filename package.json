@@ -4,8 +4,13 @@
   "bin": {
     "mcp-server-parcel": "./dist/index.js"
   },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsup",
+    "prepublishOnly": "bun run build",
     "dev": "bun run src/index.ts",
     "check": "bunx tsc --noEmit",
     "format": "biome format --write .",
